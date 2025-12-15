@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Manipulation DOM</title>
+  <style>
+    section { margin: 20px 0; padding: 10px; border: 1px solid #aaa; }
+    label { margin-right: 10px; }
+  </style>
+</head>
+<body>
+<section id="menu">
+  <h3>Menu</h3>
+  <label><input type="checkbox" class="toggle" value="lien"> Afficher Lien & Images</label>
+  <label><input type="checkbox" class="toggle" value="formulaire"> Afficher Formulaire</label>
+</section>
+  <section id="lien">
+    <h3>Lien et images</h3>
+    <a id="wiki" href="https://en.wikipedia.org">Wikipedia</a>
+  </section>
+
+  <section id="formulaire">
+    <h3>Choix utilisateur</h3>
+
+    <label for="ouinon">Texte : </label>
+    <input type="text" id="ouinon">
+    <button id="verif">Vérifier</button>
+    <br><br>
+
+    <label><input type="radio" name="choix" value="1"> Choix N°1</label>
+    <label><input type="radio" name="choix" value="2"> Choix N°2</label>
+    <label><input type="radio" name="choix" value="3"> Choix N°3</label>
+    <br><br>
+
+    <label for="volume" id="labelVolume">Volume</label>
+    <input type="range" id="volume" min="0" max="11" value="5">
+    <p id="valVolume"></p>
+
+    <label for="mute">Une case à cocher</label>
+    <input type="checkbox" id="mute">
+    <br><br>
+    <label><input type="date" id="dateChoisie"></label>
+  </section>
+
+
+
+  <section id="progression">
+    <h3>Progression</h3>
+    <progress id="bar1" value="0" max="100" ></progress>
+    <progress id="bar2" value="0" max="100"></progress>
+  </section>
+
+
+
+
+
+  <script src="formulaire.js"></script>
+</body>
+</html>
